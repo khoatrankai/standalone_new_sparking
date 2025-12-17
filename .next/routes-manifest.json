@@ -1,0 +1,270 @@
+{
+  "version": 3,
+  "pages404": true,
+  "caseSensitive": false,
+  "basePath": "",
+  "redirects": [
+    {
+      "source": "/:path+/",
+      "destination": "/:path+",
+      "internal": true,
+      "statusCode": 308,
+      "regex": "^(?:/((?:[^/]+?)(?:/(?:[^/]+?))*))/$"
+    }
+  ],
+  "headers": [],
+  "dynamicRoutes": [
+    {
+      "page": "/hr-profile/[id]",
+      "regex": "^/hr\\-profile/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/hr\\-profile/(?<nxtPid>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/management/user/[id]",
+      "regex": "^/management/user/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/management/user/(?<nxtPid>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/project/chat/[projectID]",
+      "regex": "^/project/chat/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPprojectID": "nxtPprojectID"
+      },
+      "namedRegex": "^/project/chat/(?<nxtPprojectID>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/project/info/[projectID]",
+      "regex": "^/project/info/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPprojectID": "nxtPprojectID"
+      },
+      "namedRegex": "^/project/info/(?<nxtPprojectID>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/work/scheduler/[id]",
+      "regex": "^/work/scheduler/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/work/scheduler/(?<nxtPid>[^/]+?)(?:/)?$"
+    }
+  ],
+  "staticRoutes": [
+    {
+      "page": "/",
+      "regex": "^/(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/(?:/)?$"
+    },
+    {
+      "page": "/_not-found",
+      "regex": "^/_not\\-found(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_not\\-found(?:/)?$"
+    },
+    {
+      "page": "/alerts",
+      "regex": "^/alerts(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/alerts(?:/)?$"
+    },
+    {
+      "page": "/budget",
+      "regex": "^/budget(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/budget(?:/)?$"
+    },
+    {
+      "page": "/business-statistics",
+      "regex": "^/business\\-statistics(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/business\\-statistics(?:/)?$"
+    },
+    {
+      "page": "/chat",
+      "regex": "^/chat(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/chat(?:/)?$"
+    },
+    {
+      "page": "/hr-profile",
+      "regex": "^/hr\\-profile(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/hr\\-profile(?:/)?$"
+    },
+    {
+      "page": "/login",
+      "regex": "^/login(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/login(?:/)?$"
+    },
+    {
+      "page": "/management/all_project",
+      "regex": "^/management/all_project(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/management/all_project(?:/)?$"
+    },
+    {
+      "page": "/management/all_work",
+      "regex": "^/management/all_work(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/management/all_work(?:/)?$"
+    },
+    {
+      "page": "/management/assets",
+      "regex": "^/management/assets(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/management/assets(?:/)?$"
+    },
+    {
+      "page": "/management/contractors",
+      "regex": "^/management/contractors(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/management/contractors(?:/)?$"
+    },
+    {
+      "page": "/management/customers",
+      "regex": "^/management/customers(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/management/customers(?:/)?$"
+    },
+    {
+      "page": "/management/departments",
+      "regex": "^/management/departments(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/management/departments(?:/)?$"
+    },
+    {
+      "page": "/management/detail_project",
+      "regex": "^/management/detail_project(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/management/detail_project(?:/)?$"
+    },
+    {
+      "page": "/management/detail_project/gantt",
+      "regex": "^/management/detail_project/gantt(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/management/detail_project/gantt(?:/)?$"
+    },
+    {
+      "page": "/management/detail_work",
+      "regex": "^/management/detail_work(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/management/detail_work(?:/)?$"
+    },
+    {
+      "page": "/management/employees",
+      "regex": "^/management/employees(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/management/employees(?:/)?$"
+    },
+    {
+      "page": "/management/suppliers",
+      "regex": "^/management/suppliers(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/management/suppliers(?:/)?$"
+    },
+    {
+      "page": "/management/tags",
+      "regex": "^/management/tags(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/management/tags(?:/)?$"
+    },
+    {
+      "page": "/management/user",
+      "regex": "^/management/user(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/management/user(?:/)?$"
+    },
+    {
+      "page": "/management/warehouse",
+      "regex": "^/management/warehouse(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/management/warehouse(?:/)?$"
+    },
+    {
+      "page": "/project",
+      "regex": "^/project(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/project(?:/)?$"
+    },
+    {
+      "page": "/project/gantt",
+      "regex": "^/project/gantt(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/project/gantt(?:/)?$"
+    },
+    {
+      "page": "/project/list",
+      "regex": "^/project/list(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/project/list(?:/)?$"
+    },
+    {
+      "page": "/projects",
+      "regex": "^/projects(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/projects(?:/)?$"
+    },
+    {
+      "page": "/reports",
+      "regex": "^/reports(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/reports(?:/)?$"
+    },
+    {
+      "page": "/schedule",
+      "regex": "^/schedule(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/schedule(?:/)?$"
+    },
+    {
+      "page": "/timesheet",
+      "regex": "^/timesheet(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/timesheet(?:/)?$"
+    },
+    {
+      "page": "/work",
+      "regex": "^/work(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/work(?:/)?$"
+    },
+    {
+      "page": "/work/scheduler",
+      "regex": "^/work/scheduler(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/work/scheduler(?:/)?$"
+    },
+    {
+      "page": "/work-statistics",
+      "regex": "^/work\\-statistics(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/work\\-statistics(?:/)?$"
+    }
+  ],
+  "dataRoutes": [],
+  "rsc": {
+    "header": "RSC",
+    "varyHeader": "RSC, Next-Router-State-Tree, Next-Router-Prefetch, Next-Router-Segment-Prefetch",
+    "prefetchHeader": "Next-Router-Prefetch",
+    "didPostponeHeader": "x-nextjs-postponed",
+    "contentTypeHeader": "text/x-component",
+    "suffix": ".rsc",
+    "prefetchSuffix": ".prefetch.rsc",
+    "prefetchSegmentHeader": "Next-Router-Segment-Prefetch",
+    "prefetchSegmentSuffix": ".segment.rsc",
+    "prefetchSegmentDirSuffix": ".segments"
+  },
+  "rewriteHeaders": {
+    "pathHeader": "x-nextjs-rewritten-path",
+    "queryHeader": "x-nextjs-rewritten-query"
+  },
+  "rewrites": []
+}
